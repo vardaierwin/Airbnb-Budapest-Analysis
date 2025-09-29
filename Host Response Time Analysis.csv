@@ -1,0 +1,6 @@
+host_response_time,cnt_host_response_time,avg_price,min_price,max_price,occupancy_estimate
+"within an hour",9246,25927.43,10000,99888,123.12
+"No information",1035,31299.68,10000,95889,53.91
+"within a day",252,31650.42,10000,95679,43.87
+"a few days or more",129,30049.88,10000,91295,13.58
+"within a few hours",440,29378.85,10148,96262,71.81

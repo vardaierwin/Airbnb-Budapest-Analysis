@@ -1,0 +1,12 @@
+room_type,occupancy_category,cnt_occupancy_category
+"Entire home/apt",high,6344
+"Entire home/apt",low,2752
+"Entire home/apt",medium,1322
+"Private room",low,453
+"Private room",high,144
+"Private room",medium,66
+"Shared room",low,8
+"Shared room",medium,6
+"Hotel room",high,3
+"Hotel room",low,2
+"Shared room",high,2

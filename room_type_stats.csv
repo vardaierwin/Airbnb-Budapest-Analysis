@@ -1,0 +1,39 @@
+property_type,room_type,avg_price,avg_occupancy,cnt_listings
+"Entire rental unit","Entire home/apt",26860.7629,111.463810,6604
+"Entire condo","Entire home/apt",26667.6617,123.897054,3361
+"Private room in rental unit","Private room",23056.5833,35.239899,396
+"Entire cottage","Entire home/apt",29806.8333,71.500000,6
+"Entire home","Entire home/apt",31538.0860,104.204301,93
+"Entire loft","Entire home/apt",24087.9213,160.033708,178
+"Private room in bed and breakfast","Private room",30711.7500,30.000000,12
+"Private room in home","Private room",19738.3333,45.500000,18
+"Private room in condo","Private room",16981.9277,122.987952,83
+"Private room in hostel","Private room",28133.6667,28.000000,3
+Castle,"Entire home/apt",70060.0000,6.000000,1
+"Entire guesthouse","Entire home/apt",18058.5000,91.500000,6
+"Entire townhouse","Entire home/apt",24723.5556,56.333333,9
+"Entire serviced apartment","Entire home/apt",30314.3839,101.160714,112
+"Shared room in hostel","Shared room",11849.0000,0.000000,1
+"Room in serviced apartment","Hotel room",23342.5000,76.500000,4
+"Private room","Private room",23392.3333,0.000000,6
+"Shared room in yurt","Shared room",12900.0000,0.000000,1
+"Room in boutique hotel","Private room",31979.4222,41.866667,45
+"Entire guest suite","Entire home/apt",25141.8889,78.333333,9
+"Entire villa","Entire home/apt",23643.5714,267.285714,7
+"Entire cabin","Entire home/apt",51369.5000,27.000000,2
+"Private room in guest suite","Private room",21353.0000,0.000000,1
+"Room in hotel","Hotel room",23174.0000,0.000000,1
+"Room in aparthotel","Private room",49079.1765,26.294118,17
+"Private room in villa","Private room",13649.0000,0.000000,1
+"Entire place","Entire home/apt",19260.5000,182.500000,2
+Cave,"Entire home/apt",17473.8333,171.500000,6
+"Private room in serviced apartment","Private room",27360.2500,78.750000,4
+"Room in hotel","Private room",42875.3810,14.714286,63
+"Tiny home","Entire home/apt",15565.6667,157.000000,3
+"Room in aparthotel","Entire home/apt",31041.6429,12.571429,14
+"Entire vacation home","Entire home/apt",31901.0000,91.000000,3
+"Private room in loft","Private room",23858.1818,27.818182,11
+"Shared room in rental unit","Shared room",22757.3750,30.000000,8
+"Private room in guesthouse","Private room",19721.6667,20.000000,3
+"Casa particular","Entire home/apt",44394.0000,57.000000,2
+"Shared room in hotel","Shared room",21483.1667,17.333333,6
